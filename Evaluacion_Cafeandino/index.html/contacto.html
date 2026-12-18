@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Andino | Contacto</title>
+  <!-- Framework Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Hoja de estilos propia -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- Menu de arriba -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">CAFÉ ANDINO</a>
+      <button class="navbar-toggler navbar-light" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuNavegacion">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="procesos.html">Procesos</a></li>
+          <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+        </ul>
+        <a href="contacto.html" class="btn btn-dorado">Solicitar cotización</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Portada de contacto -->
+  <header class="hero-dark-header text-center">
+    <div class="container">
+      <span class="tag-pill" style="background-color: rgba(255,255,255,0.2); color: white;">Contacto</span>
+      <h1 class="display-5 fw-bold mb-3">Solicita una cotización para tu próximo lote</h1>
+      <p class="lead">Respondemos en menos de 24 horas hábiles con precios por volumen, muestras y fechas de despacho.</p>
+    </div>
+  </header>
+
+  <!-- Seccion principal con formulario y datos de ubicacion -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        
+        <!-- Formulario de contacto -->
+        <div class="col-lg-7">
+          <div class="card card-custom p-4">
+            <h4 class="fw-bold mb-4">Datos de contacto</h4>
+            <form>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label small fw-bold">Nombre completo</label>
+                  <input type="text" class="form-control" placeholder="Ej. María Quispe" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label small fw-bold">Empresa</label>
+                  <input type="text" class="form-control" placeholder="Nombre de tu empresa">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label small fw-bold">Correo electrónico</label>
+                  <input type="email" class="form-control" placeholder="nombre@empresa.pe" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label small fw-bold">Teléfono</label>
+                  <input type="tel" class="form-control" placeholder="+51 9xx xxx xxx">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label small fw-bold">Tipo de cliente</label>
+                  <select class="form-select">
+                    <option selected>Productor / Exportador / Tostador</option>
+                    <option>Productor agrícola</option>
+                    <option>Exportador de café</option>
+                    <option>Tostaduría / Cafetería</option>
+                    <option>Otro</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label small fw-bold">Volumen mensual estimado</label>
+                  <input type="text" class="form-control" placeholder="Ej. 10 sacos de 60 kg">
+                </div>
+                <div class="col-12">
+                  <label class="form-label small fw-bold">Mensaje</label>
+                  <textarea class="form-control" rows="4" placeholder="Cuéntanos qué café buscas, origen y perfil de taza"></textarea>
+                </div>
+                <div class="col-12 mt-3">
+                  <button type="submit" class="btn btn-dorado">Enviar solicitud</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Informacion de contacto y mapa -->
+        <div class="col-lg-5">
+          <div class="p-4 rounded-3 text-white mb-4" style="background-color: var(--cafe-oscuro);">
+            <h5 class="fw-bold mb-3">Visítanos en Lima</h5>
+            <p class="small text-white-50 mb-2">Av. Industrial 1450, Ate, Lima — Perú</p>
+            <p class="small text-warning fw-bold mb-1">+51 1 000 0000</p>
+            <p class="small text-warning fw-bold mb-3">ventas@cafeandino.pe</p>
+            <p class="small text-white-50 m-0">Lun–Vie: 7:00 – 17:00 · Sáb: 8:00 – 12:00</p>
+          </div>
+
+          <!-- Mapa de Google Maps -->
+          <div class="card card-custom overflow-hidden">
+            <iframe 
+              src="[suspicious link removed]" 
+              width="100%" 
+              height="260" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Preguntas frecuentes -->
+  <section class="py-5" style="background-color: #F4EFE6;">
+    <div class="container">
+      <span class="tag-pill">Preguntas Frecuentes</span>
+      <h2 class="fw-bold mb-4">Lo que nuestros clientes preguntan primero</h2>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card card-custom h-100 p-4">
+            <h6 class="fw-bold mb-2">¿Cuál es el volumen mínimo de compra?</h6>
+            <p class="small text-muted m-0">Trabajamos desde 10 sacos de 60 kg por lote, con cotización escalonada.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card card-custom h-100 p-4">
+            <h6 class="fw-bold mb-2">¿Ofrecen muestras antes de comprar?</h6>
+            <p class="small text-muted m-0">Sí, enviamos muestras de 250 g con ficha de taza para tu evaluación.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card card-custom h-100 p-4">
+            <h6 class="fw-bold mb-2">¿Emiten documentación de exportación?</h6>
+            <p class="small text-muted m-0">Sí, cada lote incluye certificado de origen, humedad y registro de trazabilidad.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pie de pagina al ultimo -->
+  <footer id="contacto">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h5 class="fw-bold">CAFÉ ANDINO</h5>
+          <p class="small">Procesadora de café de origen peruano en Lima. Beneficio húmedo y seco, tostado y empaque para exportación.</p>
+        </div>
+        <div class="col-md-2">
+          <h6>Navegación</h6>
+          <ul class="list-unstyled small">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="procesos.html">Procesos</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h6>Contacto Directo</h6>
+          <p class="small m-0">Av. Industrial 1450, Ate, Lima</p>
+          <p class="small m-0">+51 1 000 0000</p>
+          <p class="small m-0">ventas@cafeandino.pe</p>
+        </div>
+        <div class="col-md-3">
+          <h6>Horario de Atención</h6>
+          <p class="small m-0">Lun–Vie: 7:00 – 17:00</p>
+          <p class="small m-0">Sáb: 8:00 – 12:00</p>
+        </div>
+      </div>
+      <hr class="mt-4 border-secondary">
+      <p class="text-center small m-0">© 2026 Café Andino · Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Script JS de Bootstrap 5 -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

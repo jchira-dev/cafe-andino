@@ -1,0 +1,164 @@
+/* Mis colores para la pagina */
+:root {
+  --cafe-oscuro: #231714;
+  --cafe-medio: #3A251E;
+  --crema-fondo: #FAF7F2;
+  --dorado: #C58B38;
+  --dorado-hover: #A77128;
+  --texto-negro: #1C1917;
+  --etiqueta-bg: #EFE8DC;
+  --etiqueta-color: #8C6627;
+}
+
+/* Estilos basicos */
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--crema-fondo);
+  color: var(--texto-negro);
+  margin: 0;
+}
+
+/* El menu de arriba */
+.navbar {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid #EFE8DC;
+}
+
+.navbar-brand {
+  color: var(--texto-negro) !important;
+  font-size: 1.2rem;
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  color: #555555 !important;
+  font-weight: 500;
+  margin: 0 6px;
+}
+
+.nav-link.active,
+.nav-link:hover {
+  color: var(--dorado) !important;
+}
+
+/* Las etiquetas chiquitas de arriba */
+.tag-pill {
+  display: inline-block;
+  background-color: var(--etiqueta-bg);
+  color: var(--etiqueta-color);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 4px 12px;
+  border-radius: 50px;
+  margin-bottom: 12px;
+}
+
+/* Los botones */
+.btn-dorado {
+  background-color: var(--dorado);
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 6px;
+  padding: 10px 20px;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.btn-dorado:hover {
+  background-color: var(--dorado-hover);
+  color: #ffffff;
+}
+
+.btn-oscuro {
+  background-color: var(--cafe-oscuro);
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 6px;
+  padding: 10px 20px;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.btn-oscuro:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.btn-borde {
+  border: 1px solid #CCCCCC;
+  color: var(--texto-negro);
+  background: transparent;
+  font-weight: 600;
+  border-radius: 6px;
+  padding: 10px 20px;
+}
+
+.btn-borde:hover {
+  background-color: #EFE8DC;
+}
+
+/* Estilos de las tarjetas */
+.card-custom {
+  background-color: #ffffff;
+  border: 1px solid #EFE8DC;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-custom:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* El circulo con el numero adentro */
+.numero-circulo {
+  width: 38px;
+  height: 38px;
+  background-color: var(--cafe-oscuro);
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* El cuadro dorado antes del final */
+.banner-dorado {
+  background-color: var(--dorado);
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 40px;
+}
+
+/* La portada oscura de productos y contacto */
+.hero-dark-header {
+  background: linear-gradient(rgba(35, 23, 20, 0.75), rgba(35, 23, 20, 0.75)), 
+              url('https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=1200') center/cover;
+  color: #ffffff;
+  padding: 80px 0;
+}
+
+/* El pie de pagina al ultimo */
+footer {
+  background-color: var(--cafe-oscuro);
+  color: #A09590;
+  padding-top: 50px;
+  padding-bottom: 25px;
+}
+
+footer h5, footer h6 {
+  color: #ffffff;
+}
+
+footer a {
+  color: #A09590;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #ffffff;
+}
