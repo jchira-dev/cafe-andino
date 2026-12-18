@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Andino | Productos</title>
+  <!-- Framework Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Hoja de estilos propia -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- Menu de arriba -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">CAFÉ ANDINO</a>
+      <button class="navbar-toggler navbar-light" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuNavegacion">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="procesos.html">Procesos</a></li>
+          <li class="nav-item"><a class="nav-link active" href="productos.html">Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+        <a href="contacto.html" class="btn btn-dorado">Solicitar cotización</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Portada oscura de productos -->
+  <header class="hero-dark-header text-center">
+    <div class="container">
+      <span class="tag-pill" style="background-color: rgba(255,255,255,0.2); color: white;">Catálogo de Productos</span>
+      <h1 class="display-5 fw-bold mb-3">Cafés de origen peruano para exportación e industria</h1>
+      <p class="lead">Presentaciones en sacos de 60 kg o formatos retail. Solicita muestras y cotización por volumen.</p>
+    </div>
+  </header>
+
+  <!-- Las 6 tarjetas de productos -->
+  <section class="py-5">
+    <div class="container">
+      <div class="mb-4">
+        <span class="badge bg-dark fs-6 px-3 py-2 rounded-pill">Nuestros Productos Orgánicos</span>
+      </div>
+
+      <div class="row g-4">
+        <!-- Producto 1 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card card-custom h-100">
+            <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?q=80&w=400" class="card-img-top" style="height: 180px; object-fit: cover;" alt="Café verde Cajamarca">
+            <div class="card-body d-flex flex-column">
+              <span class="small fw-bold text-muted text-uppercase">SACO 60 KG</span>
+              <h5 class="fw-bold mt-1">Café verde · Cajamarca</h5>
+              <p class="text-muted small">Taza balanceada con notas de chocolate y caramelo.</p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
+                <span class="small text-muted">Por volumen</span>
+                <a href="contacto.html" class="btn btn-dorado btn-sm">Cotizar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Producto 2 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card card-custom h-100">
+            <img src="https://images.unsplash.com/photo-1587734195503-904fca47e0e9?q=80&w=400" class="card-img-top" style="height: 180px; object-fit: cover;" alt="Café tostado Chanchamayo">
+            <div class="card-body d-flex flex-column">
+              <span class="small fw-bold text-muted text-uppercase">BOLSA 1 KG</span>
+              <h5 class="fw-bold mt-1">Café tostado · Chanchamayo</h5>
+              <p class="text-muted small">Tueste medio con cuerpo sedoso y acidez cítrica.</p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
+                <span class="small text-muted">Por volumen</span>
+                <a href="contacto.html" class="btn btn-dorado btn-sm">Cotizar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Producto 3 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card card-custom h-100">
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=400" class="card-img-top" style="height: 180px; object-fit: cover;" alt="Café molido Villa Rica">
+            <div class="card-body d-flex flex-column">
+              <span class="small fw-bold text-muted text-uppercase">BOLSA 250 G</span>
+              <h5 class="fw-bold mt-1">Café molido · Villa Rica</h5>
+              <p class="text-muted small">Molienda media para cafetera de filtro y prensa.</p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
+                <span class="small text-muted">Por volumen</span>
+                <a href="contacto.html" class="btn btn-dorado btn-sm">Cotizar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Producto 4 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card card-custom h-100">
+            <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=400" class="card-img-top" style="height: 180px; object-fit: cover;" alt="Orgánico Junín">
+            <div class="card-body d-flex flex-column">
+              <span class="small fw-bold text-muted text-uppercase">SACO 60 KG</span>
+              <h5 class="fw-bold mt-1">Orgánico · Junín</h5>
+              <p class="text-muted small">Certificado orgánico, perfil frutal y dulzor alto.</p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
+                <span class="small text-muted">Por volumen</span>
+                <a href="contacto.html" class="btn btn-dorado btn-sm">Cotizar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Producto 5 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card card-custom h-100">
+            <img src="https://images.unsplash.com/photo-1517256064527-09c73fc73e38?q=80&w=400" class="card-img-top" style="height: 180px; object-fit: cover;" alt="Especialidad Cusco">
+            <div class="card-body d-flex flex-column">
+              <span class="small fw-bold text-muted text-uppercase">SACO 30 KG</span>
+              <h5 class="fw-bold mt-1">Especialidad · Cusco</h5>
+              <p class="text-muted small">Lote de altura con perfil floral y notas de durazno.</p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
+                <span class="small text-muted">Por volumen</span>
+                <a href="contacto.html" class="btn btn-dorado btn-sm">Cotizar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Producto 6 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card card-custom h-100">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=400" class="card-img-top" style="height: 180px; object-fit: cover;" alt="Blend exportación Norte">
+            <div class="card-body d-flex flex-column">
+              <span class="small fw-bold text-muted text-uppercase">SACO 60 KG</span>
+              <h5 class="fw-bold mt-1">Blend exportación · Norte</h5>
+              <p class="text-muted small">Mezcla estable para espresso con cuerpo medio.</p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
+                <span class="small text-muted">Por volumen</span>
+                <a href="contacto.html" class="btn btn-dorado btn-sm">Cotizar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cuadro de muestras mas abajo -->
+  <section class="py-4">
+    <div class="container">
+      <div class="p-4 rounded-3 d-flex flex-column flex-md-row justify-content-between align-items-center gap-3" style="background-color: #F4EFE6;">
+        <div>
+          <h4 class="fw-bold m-0">¿No sabes qué perfil elegir?</h4>
+          <p class="text-muted small m-0">Te enviamos muestras de 250 g con fichas de taza para que compares antes de cotizar.</p>
+        </div>
+        <a href="contacto.html" class="btn btn-oscuro">Solicitar muestras</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pie de pagina al ultimo -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h5 class="fw-bold">CAFÉ ANDINO</h5>
+          <p class="small">Procesadora de café de origen peruano en Lima. Beneficio húmedo y seco, tostado y empaque para exportación.</p>
+        </div>
+        <div class="col-md-2">
+          <h6>Navegación</h6>
+          <ul class="list-unstyled small">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="procesos.html">Procesos</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h6>Contacto Directo</h6>
+          <p class="small m-0">Av. Industrial 1450, Ate, Lima</p>
+          <p class="small m-0">+51 1 000 0000</p>
+          <p class="small m-0">ventas@cafeandino.pe</p>
+        </div>
+        <div class="col-md-3">
+          <h6>Horario de Atención</h6>
+          <p class="small m-0">Lun–Vie: 7:00 – 17:00</p>
+          <p class="small m-0">Sáb: 8:00 – 12:00</p>
+        </div>
+      </div>
+      <hr class="mt-4 border-secondary">
+      <p class="text-center small m-0">© 2026 Café Andino · Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Script JS de Bootstrap 5 -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
